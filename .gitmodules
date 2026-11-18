@@ -1,0 +1,3 @@
+[submodule "src/mycobot_280_ros2"]
+	path = src/mycobot_280_ros2
+	url = git@github.com:UoM-RSDP-Team-10/mycobot_280_ros2.git
